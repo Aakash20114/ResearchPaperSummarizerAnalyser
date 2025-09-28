@@ -1,0 +1,18 @@
+# AI Research Paper Analyzer (RAG Multi-Agent System)
+This application is a multi-agent RAG system for automated analysis and interactive querying of PDF research papers using FastAPI, Streamlit, Qdrant, and the Gemini API.
+
+
+1. Install Dependencies
+
+pip install -r requirements.txt
+
+2. Run the Backend (API)
+
+cd backend
+uvicorn main:app --reload --port 8000
+
+3. Run the Frontend (UI)
+In a separate terminal, launch the Streamlit interface from the project root:
+
+streamlit run app.py
+

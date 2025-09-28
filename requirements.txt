@@ -1,0 +1,12 @@
+fastapi
+pydantic
+typing
+python-dotenv
+langchain-huggingface
+qdrant-client
+langchain-community
+langchain
+langchain-google-genai
+langchain-qdrant
+streamlit
+requests
